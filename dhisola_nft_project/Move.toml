@@ -1,0 +1,13 @@
+[package]
+name = "dhisola_nft_project"
+edition = "2024"         # edition = "legacy" to use legacy (pre-2024) Move
+# license = ""           # e.g., "MIT", "GPL", "Apache 2.0"
+# authors = ["Daryl Ivan Hisola (darylhisola@g.cjc.edu.ph)"]      # e.g., ["Joe Smith (joesmith@noemail.com)", "John Snow (johnsnow@noemail.com)"]
+
+[addresses]
+nft_project = "0x0"
+
+[dependencies]
+
+# Read more about the package management system options:
+# https://docs.sui.io/guides/developer/sui-101/move-package-management
